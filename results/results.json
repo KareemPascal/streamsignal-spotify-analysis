@@ -1,0 +1,32 @@
+{
+  "recordings": 4598,
+  "modelled": 3517,
+  "elasticity": {
+    "YouTube Views": {
+      "estimate": 0.312,
+      "low": 0.243,
+      "high": 0.384
+    },
+    "TikTok Views": {
+      "estimate": 0.123,
+      "low": 0.091,
+      "high": 0.156
+    }
+  },
+  "cv_r2": {
+    "Age and explicit flag": 0.288,
+    "+ TikTok views": 0.324,
+    "+ YouTube views": 0.36,
+    "+ both": 0.397
+  },
+  "top_quarter": {
+    "quarter": "2002Q4",
+    "songs": 1
+  },
+  "tiktok_views": {
+    "mean": 1161723536,
+    "median": 266064027,
+    "missing_share": 0.213,
+    "missing_share_2024_releases": 0.729
+  }
+}
